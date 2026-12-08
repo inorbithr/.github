@@ -44,11 +44,12 @@
 
 ### Open source here
 
-The agent, the SDKs and the command line are open source; the platform is not. The
+ahto, the agent, the SDKs and the command line are open source; the platform is not. The
 [open source page](https://inorbit.hr/open-source/) lists them.
 
 | Repository | What it is | Release |
 | --- | --- | --- |
+| [**ahto**](https://github.com/inorbithr/ahto) | Code and history for your coding agent, one call away. It keeps every commit, file, author and symbol of your repositories as tables on your disk, and your agent asks over MCP or SQL instead of running `git log`, `blame` and `grep`. One binary, local, no account and no cloud. Apache 2.0. [ahto.dev](https://ahto.dev) | [![ahto](https://img.shields.io/github/v/release/inorbithr/ahto?include_prereleases&label=ahto&color=ff9e1b)](https://github.com/inorbithr/ahto/releases) |
 | [**dataplane**](https://github.com/inorbithr/dataplane) | The agent that runs checks inside your network and connects outbound only. Its Helm chart is published with it. | [![agent](https://img.shields.io/github/v/release/inorbithr/dataplane?include_prereleases&label=agent&color=ff9e1b)](https://github.com/inorbithr/dataplane/releases) |
 | [**sdk**](https://github.com/inorbithr/sdk) | `iohr`, the command line, and SDKs for the InOrbit API: Rust, TypeScript, Python and Go on their registries, C# and Java from source | [![iohr](https://img.shields.io/github/v/release/inorbithr/sdk?include_prereleases&filter=iohr%2F*&label=iohr&color=ff9e1b)](https://github.com/inorbithr/sdk/releases) |
 | [**homebrew-tap**](https://github.com/inorbithr/homebrew-tap) | `brew install inorbithr/tap/iohr`, the command line for macOS and Linux | follows the `iohr` releases |
