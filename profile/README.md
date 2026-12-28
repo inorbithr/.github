@@ -35,31 +35,24 @@
   completed.
 - **Company:** InOrbit d.o.o., Croatia.
 
-<p align="center"><a href="https://status.inorbit.hr">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.inorbit.hr/v1/status/widget.svg?theme=dark">
-    <img alt="Systems and health: the live status of InOrbit's public services, from status.inorbit.hr" src="https://api.inorbit.hr/v1/status/widget.svg?theme=light" width="480">
-  </picture>
-</a><br><sub>Live from <a href="https://status.inorbit.hr">status.inorbit.hr</a></sub></p>
-
 ### Open source here
-
-The agent, the SDKs and the command line are open source; the platform is not. The
-[open source page](https://inorbit.hr/open-source/) lists them.
 
 | Repository | What it is | Release |
 | --- | --- | --- |
-| [**dataplane**](https://github.com/inorbithr/dataplane) | The agent that runs checks inside your network and connects outbound only. Its Helm chart is published with it. | [![agent](https://img.shields.io/github/v/release/inorbithr/dataplane?include_prereleases&label=agent&color=ff9e1b)](https://github.com/inorbithr/dataplane/releases) |
-| [**sdk**](https://github.com/inorbithr/sdk) | `iohr`, the command line, and SDKs for the InOrbit API: Rust, TypeScript, Python and Go on their registries, C# and Java from source | [![iohr](https://img.shields.io/github/v/release/inorbithr/sdk?include_prereleases&filter=iohr%2F*&label=iohr&color=ff9e1b)](https://github.com/inorbithr/sdk/releases) |
-| [**homebrew-tap**](https://github.com/inorbithr/homebrew-tap) | `brew install inorbithr/tap/iohr`, the command line for macOS and Linux | follows the `iohr` releases |
+| [**ahto**](https://github.com/inorbithr/ahto) | Your coding agent knows the code before it changes it: who uses it, who wrote it and why, which tests to run. One call over MCP or SQL, on your own machine, no account and no cloud. [ahto.dev](https://ahto.dev) | [![ahto](https://img.shields.io/github/v/release/inorbithr/ahto?include_prereleases&label=ahto&color=ff9e1b)](https://github.com/inorbithr/ahto/releases) |
+| [**starter-kit**](https://github.com/inorbithr/starter-kit) | Everything you need to start building with coding agents: instructions, decision records, rules, skills, specs and CI. | copy it into your project |
+
+Both are under the Apache 2.0 licence.
 
 ### Try it
 
 ```sh
-brew trust inorbithr/tap
-brew install inorbithr/tap/iohr
-iohr login
+curl -fsSL https://ahto.dev/install.sh | sh    # Linux and macOS, no sudo
+ahto setup                                     # connect your coding agents
+ahto crawl https://github.com/golang/example   # read a repository's history
 ```
+
+Or look around first in the [live demo](https://demo.ahto.dev), without an account.
 
 Write to [reach@inorbit.hr](mailto:reach@inorbit.hr) for early access, a pilot or a
 partnership. Security reports go to the contact in
