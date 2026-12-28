@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img"><title>InOrbit: engineering doesn't stop at code. One workspace for people, agents and systems</title>
+<g transform="translate(-2 8) scale(4)"><circle cx="18.184" cy="17.014" r="6.786" fill="none" stroke="#fafafa" stroke-width="2.028"/><rect x="6.406" y="11.164" width="2.184" height="13.65" rx="1.092" fill="#fafafa"/><circle cx="7.498" cy="8.824" r="1.482" fill="#ff9e1b"/></g>
+<text x="142" y="62" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fafafa" letter-spacing="-0.9" xml:space="preserve">Engineering doesn't</text>
+<text x="142" y="102" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fafafa" letter-spacing="-0.9" xml:space="preserve">stop at code.</text>
+<text x="20" y="175" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#a3a3a3" xml:space="preserve">one workspace</text>
+<path d="M28 188V202q0 12 12 12h8" fill="none" stroke="#30343b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="214" r="4" fill="#ff9e1b"/>
+<text x="72" y="219" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#fafafa" xml:space="preserve">people</text>
+<text x="176" y="219" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a3a3a3" xml:space="preserve">decide and approve</text>
+<path d="M28 202V246q0 12 12 12h8" fill="none" stroke="#30343b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="258" r="4" fill="#ff9e1b"/>
+<text x="72" y="263" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#fafafa" xml:space="preserve">agents</text>
+<text x="176" y="263" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a3a3a3" xml:space="preserve">do the work, with evidence</text>
+<path d="M28 246V290q0 12 12 12h8" fill="none" stroke="#30343b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="302" r="4" fill="#ff9e1b"/>
+<text x="72" y="307" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#fafafa" xml:space="preserve">systems</text>
+<text x="176" y="307" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a3a3a3" xml:space="preserve">are built and operated</text>
+</svg>

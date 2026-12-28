@@ -1,11 +1,11 @@
 <p align="center"><a href="https://inorbit.hr">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/hero-dark.png">
-    <img alt="InOrbit: build and run automated software, keep control of every change" src="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/hero-light.png" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/banner-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/banner-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/banner-wide-dark.svg">
+    <img alt="InOrbit: engineering doesn't stop at code. One workspace: people decide and approve, agents do the work, systems are built and operated" src="https://raw.githubusercontent.com/inorbithr/.github/main/.github/assets/banner-wide-light.svg" width="100%">
   </picture>
 </a></p>
-
-<h3 align="center">Engineering doesn't stop at code.</h3>
 
 <p align="center">
   One workspace for people, AI agents, and the systems they build and operate.<br>
