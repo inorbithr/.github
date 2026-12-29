@@ -13,27 +13,18 @@
 </p>
 
 <p align="center">
+  It starts with <a href="https://ahto.dev"><b>ahto</b></a>, open source: your coding agent knows the code before it changes it.<br>
+  On your own machine, no account and no cloud.
+</p>
+
+<p align="center">
+  <a href="https://ahto.dev">ahto.dev</a> ·
+  <a href="https://demo.ahto.dev">Live demo</a> ·
   <a href="https://inorbit.hr">inorbit.hr</a> ·
-  <a href="https://developers.inorbit.hr/">Developers</a> ·
-  <a href="https://inorbit.hr/open-source/">Open source</a> ·
-  <a href="https://status.inorbit.hr">Status</a> ·
   <a href="mailto:reach@inorbit.hr">reach@inorbit.hr</a>
 </p>
 
 ---
-
-### What InOrbit is
-
-- **Change flow:** request or incident → plan → pull request → CI checks → approval by a
-  person → merge → rollout. Each step is recorded with its evidence.
-- **Interfaces:** HTTP API with server-sent events and a WebSocket stream, the `iohr`
-  command line, SDKs (Rust, TypeScript, Python, Go; C# and Java from source), an MCP
-  server and extensions.
-- **Agent:** `dataplane` runs checks inside your network over one outbound WebSocket to
-  `api.inorbit.hr`. It opens no inbound ports.
-- **Status:** pre-release, with partners. SOC 2 and ISO 27001 in preparation; no audit
-  completed.
-- **Company:** InOrbit d.o.o., Croatia.
 
 ### Open source here
 
@@ -53,6 +44,12 @@ ahto crawl https://github.com/golang/example   # read a repository's history
 ```
 
 Or look around first in the [live demo](https://demo.ahto.dev), without an account.
+
+### About InOrbit
+
+- **Status:** pre-release, with partners. SOC 2 and ISO 27001 in preparation; no audit
+  completed.
+- **Company:** InOrbit d.o.o., Croatia.
 
 Write to [reach@inorbit.hr](mailto:reach@inorbit.hr) for early access, a pilot or a
 partnership. Security reports go to the contact in
